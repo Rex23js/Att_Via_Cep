@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Meu Endereço Fácil</title>
+  </head>
+  <body>
+    <h1>Buscador de Cep</h1>
+
+    <form id="cep-form">
+      <label for="cep-input">Digite o CEP:</label>
+      <input type="text" id="cep-input" placeholder="00000-000" required />
+      <button type="submit">Buscar</button>
+    </form>
+    <div id="cep-result" class="base-background"></div>
+
+    <h1>Posts do JSONPlaceholder</h1>
+    <div id="posts-container" class="base-background"></div>
+
+    <h1>Imagens Aleatórias de Gatos</h1>
+    <div id="cat-image-container" class="image-container base-background">
+      <p>Carregando imagem de gato...</p>
+    </div>
+    <button id="load-cat-button">Carregar Outro Gato</button>
+
+    <h1>Imagens Aleatórias de Cachorros</h1>
+    <div id="dog-image-container" class="image-container base-background">
+      <p>Carregando imagem de cachorro...</p>
+    </div>
+    <button id="load-dog-button">Carregar Outro Cachorro</button>
+
+    <h1>Conselhos Aleatórios</h1>
+    <div id="advice-container" class="base-background">
+      <p>Carregando conselhos...</p>
+    </div>
+    <button id="load-advice-button">Carregar Mais Conselhos</button>
+
+    <h1>Adivinhe a Idade pelo Nome</h1>
+    <form id="age-form">
+      <label for="name-input">Digite um nome:</label>
+      <input type="text" id="name-input" placeholder="Ex: João" required />
+      <button type="submit">Adivinhar Idade</button>
+    </form>
+    <div id="age-result" class="base-background">
+      <p>Digite um nome e clique em "Adivinhar Idade".</p>
+    </div>
+
+    <h1>Meu Endereço IP Público</h1>
+    <div id="ip-result" class="base-background">
+      <p>Carregando seu endereço IP...</p>
+    </div>
+    <button id="load-ip-button">Mostrar Meu IP</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
